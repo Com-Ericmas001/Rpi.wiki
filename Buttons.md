@@ -1,5 +1,3 @@
-# Buttons
-
 You must plug your buttons like this: (Example using GPIO 25)
 ![Button Schemantics](https://github.com/Com-Ericmas001/Rpi/raw/master/Doc/Images/Button.png)
 
