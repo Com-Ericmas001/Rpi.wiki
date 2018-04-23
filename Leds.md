@@ -1,5 +1,3 @@
-# Leds
-
 You must plug your leds like this: (Example using GPIO 25, Shorter leg plugged onto the blue wire)
 ![Button Schemantics](https://github.com/Com-Ericmas001/Rpi/raw/master/Doc/Images/Led.png)
 
